@@ -1,0 +1,28 @@
+Based on the interview performance, generate a personalized learning roadmap.
+
+Job Role: {job_role}
+Overall Score: {overall_score}/10
+Weaknesses: {weaknesses}
+Strengths: {strengths}
+
+Candidate's Current Skills:
+{skills}
+
+Generate:
+1. A structured learning roadmap with weekly milestones
+2. Recommended topics to study
+3. Resources and practice suggestions
+4. Skills to develop for the target role
+
+Respond with ONLY a JSON object:
+{{
+    "learning_roadmap": [
+        {{"week": 1, "focus": "Topic", "tasks": ["task1", "task2"]}},
+        {{"week": 2, "focus": "Topic", "tasks": ["task1", "task2"]}},
+        {{"week": 3, "focus": "Topic", "tasks": ["task1", "task2"]}},
+        {{"week": 4, "focus": "Topic", "tasks": ["task1", "task2"]}}
+    ],
+    "recommended_topics": ["topic1", "topic2", "topic3", "topic4", "topic5"],
+    "practice_suggestions": ["suggestion1", "suggestion2", "suggestion3"],
+    "skills_to_develop": ["skill1", "skill2", "skill3"]
+}}

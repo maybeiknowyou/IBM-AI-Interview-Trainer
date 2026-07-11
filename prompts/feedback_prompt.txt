@@ -1,0 +1,30 @@
+Provide detailed, constructive feedback for the following interview response.
+
+Job Role: {job_role}
+Question: {question}
+Candidate's Answer: {answer}
+
+Evaluation Scores:
+- Technical Accuracy: {technical_accuracy}/10
+- Communication: {communication}/10
+- Grammar: {grammar}/10
+- Confidence: {confidence}/10
+- Problem Solving: {problem_solving}/10
+- Completeness: {completeness}/10
+- Professionalism: {professionalism}/10
+- STAR Method: {star_method}/10
+
+Provide:
+1. What the candidate did well
+2. Specific areas for improvement
+3. Actionable suggestions for a better answer
+4. An example of an improved answer
+
+Respond with ONLY a JSON object:
+{{
+    "strengths": ["strength1", "strength2", "strength3"],
+    "improvements": ["improvement1", "improvement2", "improvement3"],
+    "suggestions": ["suggestion1", "suggestion2", "suggestion3"],
+    "improved_answer": "A complete example of a stronger answer",
+    "encouragement": "A brief encouraging message"
+}}

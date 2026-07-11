@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IBM watsonx AI Interview Trainer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">wx</div>
+          <div>
+            <strong>Interview Trainer</strong>
+            <span>IBM watsonx AI</span>
+          </div>
+        </div>
+        <nav class="nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="dashboard">Dashboard</button>
+          <button class="nav-item" data-view="upload">Resume Upload</button>
+          <button class="nav-item" data-view="setup">Interview Setup</button>
+          <button class="nav-item" data-view="interview">AI Interview</button>
+          <button class="nav-item" data-view="report">Report</button>
+          <button class="nav-item" data-view="history">History</button>
+          <button class="nav-item" data-view="settings">Settings</button>
+        </nav>
+        <div class="sidebar-status">
+          <span id="apiStatusDot"></span>
+          <div>
+            <strong id="apiStatusText">Checking API</strong>
+            <small id="apiStatusUrl"></small>
+          </div>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">AICTE IBM SkillsBuild Hackathon</p>
+            <h1 id="viewTitle">Dashboard</h1>
+          </div>
+          <div class="topbar-actions">
+            <button class="icon-button" id="refreshButton" title="Refresh current view">Refresh</button>
+            <label class="theme-toggle">
+              <input type="checkbox" id="themeToggle" />
+              <span>Dark</span>
+            </label>
+          </div>
+        </header>
+
+        <section id="alertHost" class="alerts" aria-live="polite"></section>
+        <section id="viewHost" class="view-host"></section>
+      </main>
+    </div>
+
+    <template id="loadingTemplate">
+      <div class="loading-panel">
+        <div class="loader"></div>
+        <p>Loading workspace</p>
+      </div>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

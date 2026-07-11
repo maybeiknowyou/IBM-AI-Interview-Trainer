@@ -1,0 +1,32 @@
+Evaluate the following interview answer for a {job_role} position.
+
+Question: {question}
+
+Candidate's Answer: {answer}
+
+Relevant Context from Resume: {context}
+
+Evaluate the answer on these 8 dimensions (score each 0-10):
+1. Technical Accuracy - Correctness of technical content and domain knowledge
+2. Communication - Clarity, structure, and articulation of ideas
+3. Grammar - Language quality, proper grammar, and vocabulary
+4. Confidence - Assertiveness and conviction in the response
+5. Problem Solving - Analytical thinking and approach to challenges
+6. Completeness - Thoroughness and coverage of all aspects
+7. Professionalism - Professional tone and appropriate demeanor
+8. STAR Method - Use of Situation, Task, Action, Result framework
+
+Respond with ONLY a JSON object:
+{{
+    "technical_accuracy": <score>,
+    "communication": <score>,
+    "grammar": <score>,
+    "confidence": <score>,
+    "problem_solving": <score>,
+    "completeness": <score>,
+    "professionalism": <score>,
+    "star_method": <score>,
+    "strengths": ["strength1", "strength2"],
+    "weaknesses": ["weakness1", "weakness2"],
+    "feedback": "Detailed constructive feedback paragraph"
+}}

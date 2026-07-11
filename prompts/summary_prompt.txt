@@ -1,0 +1,37 @@
+Generate a comprehensive interview summary report.
+
+Job Role: {job_role}
+Difficulty: {difficulty}
+Interview Type: {interview_type}
+Total Questions: {total_questions}
+
+Question-by-Question Performance:
+{question_details}
+
+Overall Scores:
+- Technical Accuracy: {avg_technical}/10
+- Communication: {avg_communication}/10
+- Grammar: {avg_grammar}/10
+- Confidence: {avg_confidence}/10
+- Problem Solving: {avg_problem_solving}/10
+- Completeness: {avg_completeness}/10
+- Professionalism: {avg_professionalism}/10
+- STAR Method: {avg_star_method}/10
+- Overall: {overall_score}/10
+
+Provide a comprehensive summary including:
+1. Overall performance assessment
+2. Top 3 strengths demonstrated
+3. Top 3 areas needing improvement
+4. Readiness level for the target role
+5. Key takeaways
+
+Respond with ONLY a JSON object:
+{{
+    "summary": "Comprehensive performance summary paragraph",
+    "overall_assessment": "Brief overall assessment",
+    "readiness_level": "Not Ready|Needs Improvement|Moderately Ready|Well Prepared|Highly Prepared",
+    "top_strengths": ["strength1", "strength2", "strength3"],
+    "top_weaknesses": ["weakness1", "weakness2", "weakness3"],
+    "key_takeaways": ["takeaway1", "takeaway2", "takeaway3"]
+}}
